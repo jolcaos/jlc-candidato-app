@@ -1,0 +1,26 @@
+name: jlc_candidato_app
+description: José Luis Cardona - Un futuro para todos. App oficial del candidato.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  url_launcher: ^6.1.7
+  intl: ^0.17.0
+  firebase_core: ^2.24.0
+  cloud_firestore: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/data/news.json
